@@ -1,0 +1,30 @@
+
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "commonjs",
+    "lib": ["es6", "esnext", "dom"],
+    "jsx": "react-native",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": "./",
+    "allowJs": true,
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "moduleResolution": "node",
+    "paths": {
+      "*": ["src/*"],
+      "firebase/*": ["@react-native-firebase/*/index"],
+      "@react-native-firebase/app": ["node_modules/@react-native-firebase/app"],
+      "@react-native-firebase/firestore": ["node_modules/@react-native-firebase/firestore"]
+    },
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "include": ["src", "path/to/firebase-auth.d.ts"],
+  "exclude": ["node_modules"]
+}
